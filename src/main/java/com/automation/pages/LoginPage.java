@@ -36,11 +36,11 @@ public class LoginPage {
         utils.tap(loginButton);
     }
 
-    public void isMenuDisplayed() {
-        utils.isElementDisplayed(menuButton);
+    public boolean isMenuDisplayed() {
+        return utils.isElementDisplayed(menuButton);
     }
 
-    public void isCartDisplayed() {
-        utils.isElementDisplayed(cartButton);
+    public boolean isCartDisplayed() {
+        return utils.isElementDisplayed(cartButton);
     }
 }

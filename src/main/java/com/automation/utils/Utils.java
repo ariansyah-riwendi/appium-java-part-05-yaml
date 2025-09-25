@@ -23,10 +23,11 @@ public class Utils {
         element.sendKeys(text);
     }
 
-    public void isElementDisplayed(By locator) {
+    public boolean isElementDisplayed(By locator) {
         try {
-            driver.findElement(locator).isDisplayed();
-        } catch (Exception ignored) {
+            return driver.findElement(locator).isDisplayed();
+        } catch (Exception e) {
+            return false;
         }
     }
 }
